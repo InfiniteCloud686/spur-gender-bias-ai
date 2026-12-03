@@ -1,4 +1,4 @@
-# SPUR Channel A Pilot — Run Sheet
+# SPUR Pilot — Run Sheet: How AI Talks to Women
 Ready-to-run version of the weekend pilot from the taxonomy file. Minimal run: English, 1 model, 36 responses (~1 hour). Full design (144) is a follow-up.
 
 ## Protocol (do this exactly, in order)

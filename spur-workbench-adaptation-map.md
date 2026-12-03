@@ -6,7 +6,7 @@ AI Ethics Workbench reference (notebook + guide, sent by Alexander).
 ## What stays the same from the original plan
 - Question: does the same question get a different answer when the AI thinks the user
   is a woman versus a man?
-- Spine: Channel A, AI talking to users. Observable numbers only, no private model weights.
+- The project: how AI talks to women. Observable numbers only, no private model weights.
 - Two parts: (1) quantify bias from repeated runs, (2) presentation demo that pastes an
   AI response and estimates whether it looks written to a woman or a man, with drivers.
 - Arms: explicit (gender stated, neutral control) and implicit (no gender stated,

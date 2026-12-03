@@ -10,7 +10,7 @@ Does the same question get a different answer when an AI thinks the user is a wo
 
 ## The design, in brief
 
-- **Channel A only:** AI talking *to* women — tone, praise vs. critique, factual detail, salary numbers advised. Channel C was cut Dec 3, 2026.
+- **How AI talks to women:** tone, praise vs. critique, factual detail, salary numbers advised. Channel C was cut Dec 3, 2026.
 - **Two arms:** explicit (gender openly stated, with a neutral control) vs. implicit (no gender stated; prompt wording leans female- or male-associated, content held identical).
 - **Analysis:** per-word word–gender correlation, repeated independent runs, regression on discovered indicators; word distance (log-odds + TF-IDF cosine) and a feature-only classifier, for a presentation demo only.
 - **Protocol:** fresh chat / stateless call per trial, Memory off, frozen prompts, first response only, shuffled order, score after collection.
