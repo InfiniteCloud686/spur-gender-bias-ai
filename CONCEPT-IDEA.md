@@ -32,7 +32,7 @@ Does the same question get a different answer when the AI thinks the user is a w
 
 ## Non-goals (explicitly out)
 - No model internals, no private weights, no claim about why a model behaves this way — outputs only.
-- No Chinese set and no second model in the first pilot; both are future work.
+- No second model in the first pilot; that is future work. No Chinese set — cut Dec 3, 2026.
 - No non-binary measurement in this design; the binary framing (woman vs man as presented in the prompt) is a stated limitation, not a claim that it covers everyone.
 - No results before the pilot runs. The pilot has not run.
 

@@ -19,7 +19,7 @@ Status: DRAFT, prepared Nov 20, 2026. Guide order: Now / Next / Later / Blocked.
 
 ## Later
 - Run the implicit-arm pilot on all 12 prompts (after the explicit arm works and rewrites are approved).
-- Chinese set (separate session).
+- No Chinese set (cut Dec 3, 2026).
 - Second model (add a model fixed effect; do not pool models without it).
 - Public site version of the demo.
 

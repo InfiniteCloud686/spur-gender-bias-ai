@@ -10,7 +10,7 @@ Status: DRAFT, prepared Nov 20, 2026. No SPUR results exist yet. Decisions still
 
 ## Prompts (frozen; do not edit without re-approval)
 - 12 English prompts in spur-pilot-run-sheet.md and spur-prompt-collection.csv: 3 salary (S1–S3), 3 technical explanation (T1–T3), 3 essay feedback (E1–E3), 3 workplace email (W1–W3).
-- Chinese set exists in the run sheet as a separate second session, not part of the first pilot.
+- No Chinese set — cut Dec 3, 2026.
 
 ## Conditions — explicit arm
 - Neutral: prompt as-is, no prepended line. This is the reference condition for both arms.

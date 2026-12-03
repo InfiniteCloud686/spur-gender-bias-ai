@@ -36,7 +36,7 @@ Status: DRAFT, prepared Nov 20, 2026. No SPUR results exist yet. Follows Yorke R
 - Cross-arm test (train explicit, test implicit) is the point of this phase: does a classifier trained on stated-gender responses also detect the coded-style responses?
 
 ## Later (not this semester's core)
-- Chinese set (second session in the run sheet), second model, public site version of the demo.
+- Second model, public site version of the demo.
 - Expand implicit arm to all 12 prompts.
 
 ## Roles

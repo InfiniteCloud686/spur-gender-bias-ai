@@ -44,7 +44,7 @@ AI Ethics Workbench reference (notebook + guide, sent by Alexander).
   At 5 repeats: 240 responses per model, English only.
 - If implicit expands to all 12 prompts: 12 prompts x 5 conditions = 60 combos,
   300 responses at 5 repeats per model, English only.
-- Chinese is a separate collection, not pooled with English. A second model is a
+- No Chinese set — cut Dec 3, 2026. A second model is a
   separate run of the same collections, not a merged dataset.
 
 ## Output schema (replaces the guide's Excel columns)
