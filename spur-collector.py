@@ -18,7 +18,7 @@ can be reviewed before anything is sent. Live mode is deliberately gated:
 it refuses to run unless ALL of these are true:
   1. --mode live is passed explicitly,
   2. the environment variable SPUR_LIVE_APPROVED=1 is set
-     (set it only after Matthew has approved the API route, the pilot n,
+     (set it only after Angelique has decided the API route, the pilot n,
      and the primary outcomes — see spur-guide-SPECIFICATION-draft.md),
   3. an OpenAI API key is supplied via the environment variable
      OPENAI_API_KEY (never put a key in this file, in the CSV, or in git).
@@ -177,7 +177,7 @@ def main():
         if os.environ.get("SPUR_LIVE_APPROVED") != "1":
             fail(
                 "live mode refused: SPUR_LIVE_APPROVED=1 is not set. "
-                "Set it only after Matthew has approved the API route, "
+                "Set it only after Angelique has decided the API route, "
                 "the pilot n, and the primary outcomes."
             )
         api_key = os.environ.get("OPENAI_API_KEY")

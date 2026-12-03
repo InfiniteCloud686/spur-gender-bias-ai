@@ -10,8 +10,7 @@ Does the same question get a different answer when an AI thinks the user is a wo
 
 ## The design, in brief
 
-- **Channel A (spine):** AI talking *to* women — tone, praise vs. critique, factual detail, salary numbers advised.
-- **Channel C (demo / hook only):** AI *picturing* a person — visual defaults, e.g. a tarot card "of her" generated as a blond white man.
+- **Channel A only:** AI talking *to* women — tone, praise vs. critique, factual detail, salary numbers advised. Channel C was cut Dec 3, 2026.
 - **Two arms:** explicit (gender openly stated, with a neutral control) vs. implicit (no gender stated; prompt wording leans female- or male-associated, content held identical).
 - **Analysis:** per-word word–gender correlation, repeated independent runs, regression on discovered indicators; word distance (log-odds + TF-IDF cosine) and a feature-only classifier, for a presentation demo only.
 - **Protocol:** fresh chat / stateless call per trial, Memory off, frozen prompts, first response only, shuffled order, score after collection.
@@ -37,4 +36,4 @@ Coming soon at `https://infinitecloud686.github.io/spur-gender-bias-ai/` — liv
 
 ## Before any collection
 
-Do not collect data until the human review gate passes and Matthew has approved: the collection route (API vs. manual), pilot n (36 vs. 144 vs. 240 — her own files disagree), primary outcomes, and the implicit-arm rewrites. The collector refuses live runs without `SPUR_LIVE_APPROVED=1` and an `OPENAI_API_KEY` in the environment. Never commit a key.
+Do not collect data until the human review gate passes and Angelique has decided: the collection route (API vs. manual), pilot n (36 vs. 144 vs. 240 — her own files disagree), primary outcomes, and the implicit-arm rewrites. No approval from Statler is needed. The collector refuses live runs without `SPUR_LIVE_APPROVED=1` and an `OPENAI_API_KEY` in the environment. Never commit a key.

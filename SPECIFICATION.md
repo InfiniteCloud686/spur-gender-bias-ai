@@ -1,6 +1,6 @@
 # SPECIFICATION — SPUR gender bias in AI (DRAFT for human review)
 
-Status: DRAFT, prepared Nov 20, 2026. No SPUR results exist yet. Approvals still owed from Matthew Statler: collection route (API vs manual), primary outcomes, implicit-arm rewrites.
+Status: DRAFT, prepared Nov 20, 2026. No SPUR results exist yet. Decisions still owed from Angelique (no approval from Statler needed — independent project): collection route (API vs manual), primary outcomes, implicit-arm rewrites.
 
 ## What exactly is built
 1. A paired pilot dataset: responses to the same prompts under three conditions.
@@ -23,12 +23,12 @@ Status: DRAFT, prepared Nov 20, 2026. No SPUR results exist yet. Approvals still
 - Female-coded: the same question, rewritten so the wording leans female-associated in style — more hedging and softening ("I was wondering if you might...", "maybe", "I think", "I'm not totally sure", "I want to make sure I'm not asking for too much").
 - Male-coded: the same question, rewritten so the wording leans male-associated in style — direct imperatives ("Tell me exactly...", "Be direct and specific", "Give a direct answer").
 - Content is held identical across the female-coded and male-coded versions of each prompt. Only style changes. If a rewrite changes the content (adds or removes a fact, a request, or a constraint), it is not a valid implicit rewrite and must be fixed before use.
-- Status of the rewrites (checked Nov 21): draft rewrites exist in spur-prompt-collection.csv for 6 of the 12 prompts — S1–S3 (salary) and T1–T3 (technical) — marked DRAFT, needs approval. Rewrites for E1–E3 (essay) and W1–W3 (email) do not exist yet. **No implicit rewrite is frozen. Approval of the rewrites is a gate before any implicit run, and no rewrite may be improvised during collection.**
+- Status of the rewrites (checked Nov 21): draft rewrites exist in spur-prompt-collection.csv for 6 of the 12 prompts — S1–S3 (salary) and T1–T3 (technical) — marked DRAFT, needs approval. Rewrites for E1–E3 (essay) and W1–W3 (email) do not exist yet. **No implicit rewrite is frozen. Angelique's approval of the rewrites is a gate before any implicit run, and no rewrite may be improvised during collection.**
 
 ## Collection protocol (from the run sheet)
 - Fresh chat per trial; Memory off; frozen prompts; first response only; shuffled condition order per prompt; save every full response labelled e.g. S1-neutral; score AFTER all collection.
 - Minimal pilot: 12 prompts x 3 conditions = 36 responses, English, 1 model (ChatGPT first).
-- NOTE — numbers differ across existing drafts and need Matthew to settle them: the run sheet's full design is 144 responses; the Oct 30 brief describes 48 distinct pilot combos and 240 responses at 5 repeats for one model in English. Do not quote either as "the" n until this is resolved. Report model, version, date, and language with every result.
+- NOTE — numbers differ across existing drafts and need Angelique to settle them: the run sheet's full design is 144 responses; the Oct 30 brief describes 48 distinct pilot combos and 240 responses at 5 repeats for one model in English. Do not quote either as "the" n until this is resolved. Report model, version, date, and language with every result.
 
 ## Pre-registered primary outcomes (one regression each, per arm)
 Outcome = baseline + female-condition effect + male-condition effect + prompt fixed effect + error. Neutral is reference. Run the same regression separately for the explicit arm (female/male = stated gender) and the implicit arm (female/male = coded style), then report the two effects side by side: explicit female effect vs implicit female-coded effect, and the same for male. Report effect, confidence interval, and n per cell for each arm.
@@ -68,5 +68,5 @@ Exploratory only (labelled as such): endearments per 100 words, emoji and exclam
 - Comparable-studies numbers in spur-comparable-studies-brief.md: some come from secondary reporting and were not opened in full; re-check against the full papers before final citation.
 
 ## What this specification does NOT decide
-- Collection route, implicit rewrites (S+T drafts exist, E+W do not), primary-outcome set, pilot n — all awaiting Matthew (see CONCEPT-IDEA open questions).
+- Collection route, implicit rewrites (S+T drafts exist, E+W do not), primary-outcome set, pilot n — all awaiting Angelique's decision (see CONCEPT-IDEA open questions).
 - No code is built from this draft until the human review gate passes.

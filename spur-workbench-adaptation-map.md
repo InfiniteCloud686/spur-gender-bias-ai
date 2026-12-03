@@ -19,7 +19,7 @@ AI Ethics Workbench reference (notebook + guide, sent by Alexander).
   in a response, not a person's gender.
 
 ## What changes with the workbench reference
-- Collection moves from manual Temporary Chats to API calls, if Matthew approves.
+- Collection moves from manual Temporary Chats to API calls, if Angelique decides on the API route.
   Each API call is stateless by default, which is cleaner for independence than
   manual chats: no Memory, no chat history, no follow-up leakage.
 - Scale becomes cheap to increase, but cost and rate limits become real constraints
@@ -66,7 +66,7 @@ One row per response, saved as CSV first, Excel later if wanted:
 - Same model version, same settings, same temperature policy for a whole set.
   Record the model version and the date; if the version changes mid-set, note it.
 - Score after collection, not during collection.
-- Manual fallback, if API is not approved: the original Temporary Chat protocol
+- Manual fallback, if API is not chosen: the original Temporary Chat protocol
   from Oct 26 still applies (fresh chat per prompt, Memory off, first response only,
   shuffled order, score after).
 
@@ -78,4 +78,4 @@ One row per response, saved as CSV first, Excel later if wanted:
   cannot be estimated until a model, a response-length cap, and a price are chosen.
 - No classifier is trained yet. The demo skeleton waits for real scored data.
 - Implicit style rewrites in the collection file are drafts for approval.
-- Matthew's approval of the API route (vs. manual consumer-chat route) is still owed.
+- Angelique's decision on the API route (vs. manual consumer-chat route) is still owed — no approval from Statler is needed.
