@@ -1,0 +1,24 @@
+# Secrets — never commit these
+.env
+.env.*
+*.key
+*.pem
+*credentials*
+*secret*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Collected responses and local runs (keep out until deliberately shared)
+spur-collected-responses-*.csv
+*-manual-list.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
